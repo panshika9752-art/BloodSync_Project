@@ -58,7 +58,7 @@
 		</init-param>
 		<init-param>
 			<param-name>admin_password</param-name>
-			<param-value>your_admin_assword</param-value>
+			<param-value>your_admin_password</param-value>
 		</init-param>
 	</servlet>
 	<servlet-mapping>
