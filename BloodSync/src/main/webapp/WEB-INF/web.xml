@@ -20,7 +20,7 @@
 	</context-param>
 	<context-param>
 		<param-name>password</param-name>
-		<param-value>Root@23769</param-value>
+		<param-value>your_password</param-value>
 	</context-param>
 	<servlet>
 		<servlet-name>DonorServlet</servlet-name>
